@@ -1,0 +1,8 @@
+name = "cine-pro"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "links_db"
+database_id = "5a1d14f4-5543-4600-aecc-77fe6c1f25f6"
